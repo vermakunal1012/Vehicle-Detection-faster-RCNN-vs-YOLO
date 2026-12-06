@@ -31,8 +31,6 @@ The main objective is to detect vehicles in images and videos and compare the pe
 - Matplotlib
 
 ## 🧠 Models Used
-
-![Comparison Graph](results/comparison_graph.png)
 ## YOLO Vehicle Detection
 ![YOLO Detection](images/yolo_detection.png)
 
@@ -41,8 +39,6 @@ The main objective is to detect vehicles in images and videos and compare the pe
 
 ## Performance Comparison
 ![Comparison Graph](images/comparison_graph.png)
-## 📁 Project Structure
-
 text
 Vehicle-Detection/
 ├── dataset/
