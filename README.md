@@ -32,14 +32,13 @@ The main objective is to detect vehicles in images and videos and compare the pe
 
 ## 🧠 Models Used
 ## YOLO Vehicle Detection
-![YOLO Detection](images/yolo_detection.png)
+
+![YOLO Detection](yolo_detection.png)
 
 ## Faster R-CNN Vehicle Detection
-![Faster R-CNN](images/faster_rcnn.png)
 
-## Performance Comparison
-![Comparison Graph](images/comparison_graph.png)
-text
+![Faster R-CNN](vehicle_detection.png)
+
 Vehicle-Detection/
 ├── dataset/
 ├── models/
