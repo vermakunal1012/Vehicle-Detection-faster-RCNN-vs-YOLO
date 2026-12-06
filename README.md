@@ -53,6 +53,12 @@ Vehicle-Detection/
 └── README.md
 
 
+## Performance Comparison
+
+![Comparison Graph](comparison_graph.png)
+
+
+
 ## 📈 Evaluation Metrics
 
 - Detection Accuracy / Precision
