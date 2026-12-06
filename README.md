@@ -55,6 +55,8 @@ Vehicle-Detection/
 
 ## Performance Comparison
 
+## Performance Comparison
+
 ![Comparison Graph](comparison_graph.png)
 
 
