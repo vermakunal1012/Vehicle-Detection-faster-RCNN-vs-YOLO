@@ -1,3 +1,4 @@
+from model_comparison import compare_models
 import cv2
 import time
 import torch
@@ -107,6 +108,12 @@ def main():
 
     cv2.imwrite("yolo_result.jpg", yolo_img)
     cv2.imwrite("faster_rcnn_result.jpg", faster_img)
+    compare_models(
+    yolo_count,
+    faster_count,
+    yolo_time,
+    faster_time
+)
 
     plt.figure(figsize=(12, 6))
 
