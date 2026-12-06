@@ -52,13 +52,9 @@ Vehicle-Detection/
 ├── requirements.txt
 └── README.md
 
-
-## Performance Comparison
-
 ## Performance Comparison
 
 ![Comparison Graph](comparison_graph.png)
-
 
 
 ## 📈 Evaluation Metrics
