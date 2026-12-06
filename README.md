@@ -32,7 +32,7 @@ The main objective is to detect vehicles in images and videos and compare the pe
 
 ## 🧠 Models Used
 
-### 1. YOLO Vehicle Detection
+![Comparison Graph](results/comparison_graph.png)
 ## YOLO Vehicle Detection
 ![YOLO Detection](images/yolo_detection.png)
 
@@ -41,16 +41,6 @@ The main objective is to detect vehicles in images and videos and compare the pe
 
 ## Performance Comparison
 ![Comparison Graph](images/comparison_graph.png)
-![YOLO Detection](results/yolo_result.jpg)
-
-### 2. Faster R-CNN Vehicle Detection
-
-![Faster R-CNN Detection](results/faster_rcnn_result.jpg)
-
-## 📊 Performance Comparison
-
-![Comparison Graph](results/comparison_graph.png)
-
 ## 📁 Project Structure
 
 text
